@@ -7,7 +7,7 @@
 	const gs = new GlobalState();
 
 	// eslint-disable-next-line svelte/no-inspect
-	$inspect(gs.greet, gs.name); // Svelte 5 rune for reactive state logging during development. TODO: Remove before production deployment.
+	$inspect(gs.greet, gs.name); // Logs reactive state changes in development; compiled out of production builds.
 
 	const handleSubmit = preventDefault(async () => {
 		if (gs.nlen && gs.glen) {
