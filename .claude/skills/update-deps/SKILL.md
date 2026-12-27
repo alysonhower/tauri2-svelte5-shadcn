@@ -30,6 +30,8 @@ npm audit fix            # never --force: that applies majors
 cargo update --manifest-path src-tauri/Cargo.toml
 ```
 
+If `npm update` crashes with `Cannot read properties of null (reading 'edgesOut')` (an npm 10 arborist bug), use `npx -y npm@11 update` and `npx -y npm@11 audit fix` instead, and say so in the report.
+
 Then check that `@tauri-apps/cli` / `@tauri-apps/api` (npm) and `tauri` (Cargo.lock) share the same minor version (e.g. all `2.13.x`); the Tauri CLI fails builds on mismatch. If they differ, bump the lagging side within its semver range.
 
 ## 4. Validate
