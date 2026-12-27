@@ -7,5 +7,10 @@
 	},
 	"rust-analyzer.cargo.targetDir": true,
 	"rust-analyzer.check.command": "clippy",
-	"rust-analyzer.check.extraArgs": ["--", "-Wclippy::pedantic"]
+	"rust-analyzer.check.extraArgs": ["--", "-Wclippy::pedantic"],
+	"editor.formatOnSave": true,
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"[rust]": {
+		"editor.defaultFormatter": "rust-lang.rust-analyzer"
+	}
 }
